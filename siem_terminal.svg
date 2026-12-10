@@ -48,31 +48,31 @@
                 
             <text x="0" y="0" class="font-mono">
                 <tspan class="timestamp">[2026-12-09]</tspan>
+                <tspan class="cve-id"> CVE-2026-23871 </tspan>
+                <tspan class="vuln-name"> Meta Platforms WhatsApp Improper Input Validation Vulnerability</tspan>
+            </text>
+            <text x="0" y="35" class="font-mono">
+                <tspan class="timestamp">[2026-12-09]</tspan>
+                <tspan class="cve-id"> CVE-2026-52910 </tspan>
+                <tspan class="vuln-name"> Linux Kernel BPF Reuseport Race Condition Vulnerability</tspan>
+            </text>
+            <text x="0" y="70" class="font-mono">
+                <tspan class="timestamp">[2026-12-09]</tspan>
                 <tspan class="cve-id"> CVE-2026-142748 </tspan>
                 <tspan class="vuln-name"> Microsoft .NET Framework Code Injection Vulnerability</tspan>
             </text>
-            <text x="0" y="35" class="font-mono">
+            <text x="0" y="105" class="font-mono">
                 <tspan class="timestamp">[2026-12-09]</tspan>
                 <tspan class="cve-id"> CVE-2026-145717 </tspan>
                 <tspan class="vuln-name"> F5 BIG-IP APM Improper Neutralization of Directives in Dynamicall...</tspan>
             </text>
-            <text x="0" y="70" class="font-mono">
+            <text x="0" y="140" class="font-mono">
                 <tspan class="timestamp">[2026-12-09]</tspan>
                 <tspan class="cve-id"> CVE-2026-144435 </tspan>
                 <tspan class="vuln-name"> F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnera...</tspan>
             </text>
-            <text x="0" y="105" class="font-mono">
-                <tspan class="timestamp">[2026-12-09]</tspan>
-                <tspan class="cve-id"> CVE-2026-131530 </tspan>
-                <tspan class="vuln-name"> Cisco Secure Email Gateway Improper Neutralization of Directives ...</tspan>
-            </text>
-            <text x="0" y="140" class="font-mono">
-                <tspan class="timestamp">[2026-12-07]</tspan>
-                <tspan class="cve-id"> CVE-2026-145693 </tspan>
-                <tspan class="vuln-name"> Microsoft Exchange Server Improper Neutralization of Input During...</tspan>
-            </text>
             </g>
         </g>
 
-        <text x="830" y="285" class="footer-text" text-anchor="end">System Last Polled: 2026-12-09 19:32:55 UTC</text>
+        <text x="830" y="285" class="footer-text" text-anchor="end">System Last Polled: 2026-12-10 11:50:59 UTC</text>
         </svg>
