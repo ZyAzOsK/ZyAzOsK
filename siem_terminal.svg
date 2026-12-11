@@ -47,32 +47,32 @@
             <g class="scroll-group">
                 
             <text x="0" y="0" class="font-mono">
+                <tspan class="timestamp">[2026-12-10]</tspan>
+                <tspan class="cve-id"> CVE-2026-136858 </tspan>
+                <tspan class="vuln-name"> JetBrains TeamCity Authorization Bypass Through User-Controlled K...</tspan>
+            </text>
+            <text x="0" y="35" class="font-mono">
+                <tspan class="timestamp">[2026-12-10]</tspan>
+                <tspan class="cve-id"> CVE-2026-147577 </tspan>
+                <tspan class="vuln-name"> Fortinet FortiAnalyzer and FortiManager Improper Authentication V...</tspan>
+            </text>
+            <text x="0" y="70" class="font-mono">
+                <tspan class="timestamp">[2026-12-10]</tspan>
+                <tspan class="cve-id"> CVE-2026-0342 </tspan>
+                <tspan class="vuln-name"> Palo Alto PAN-OS Improper Verification of Cryptographic Signature...</tspan>
+            </text>
+            <text x="0" y="105" class="font-mono">
+                <tspan class="timestamp">[2026-12-10]</tspan>
+                <tspan class="cve-id"> CVE-2026-105519 </tspan>
+                <tspan class="vuln-name"> Microsoft Windows Improper Resolution of Path Equivalence Vulnera...</tspan>
+            </text>
+            <text x="0" y="140" class="font-mono">
                 <tspan class="timestamp">[2026-12-09]</tspan>
                 <tspan class="cve-id"> CVE-2026-23871 </tspan>
                 <tspan class="vuln-name"> Meta Platforms WhatsApp Improper Input Validation Vulnerability</tspan>
             </text>
-            <text x="0" y="35" class="font-mono">
-                <tspan class="timestamp">[2026-12-09]</tspan>
-                <tspan class="cve-id"> CVE-2026-52910 </tspan>
-                <tspan class="vuln-name"> Linux Kernel BPF Reuseport Race Condition Vulnerability</tspan>
-            </text>
-            <text x="0" y="70" class="font-mono">
-                <tspan class="timestamp">[2026-12-09]</tspan>
-                <tspan class="cve-id"> CVE-2026-142748 </tspan>
-                <tspan class="vuln-name"> Microsoft .NET Framework Code Injection Vulnerability</tspan>
-            </text>
-            <text x="0" y="105" class="font-mono">
-                <tspan class="timestamp">[2026-12-09]</tspan>
-                <tspan class="cve-id"> CVE-2026-145717 </tspan>
-                <tspan class="vuln-name"> F5 BIG-IP APM Improper Neutralization of Directives in Dynamicall...</tspan>
-            </text>
-            <text x="0" y="140" class="font-mono">
-                <tspan class="timestamp">[2026-12-09]</tspan>
-                <tspan class="cve-id"> CVE-2026-144435 </tspan>
-                <tspan class="vuln-name"> F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnera...</tspan>
-            </text>
             </g>
         </g>
 
-        <text x="830" y="285" class="footer-text" text-anchor="end">System Last Polled: 2026-12-10 11:50:59 UTC</text>
+        <text x="830" y="285" class="footer-text" text-anchor="end">System Last Polled: 2026-12-11 04:54:54 UTC</text>
         </svg>
