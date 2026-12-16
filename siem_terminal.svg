@@ -47,32 +47,32 @@
             <g class="scroll-group">
                 
             <text x="0" y="0" class="font-mono">
-                <tspan class="timestamp">[2026-12-15]</tspan>
-                <tspan class="cve-id"> CVE-2026-142119 </tspan>
-                <tspan class="vuln-name"> ONLYOFFICE Workspace Insufficient Verification of Data Authentici...</tspan>
+                <tspan class="timestamp">[2026-12-16]</tspan>
+                <tspan class="cve-id"> CVE-2022-32793 </tspan>
+                <tspan class="vuln-name"> Apple Multiple Products Out-of-Bounds Write Vulnerability</tspan>
             </text>
             <text x="0" y="35" class="font-mono">
-                <tspan class="timestamp">[2026-12-15]</tspan>
-                <tspan class="cve-id"> CVE-2026-123903 </tspan>
-                <tspan class="vuln-name"> Broadcom VMware vCenter Server Improper Authentication Vulnerabil...</tspan>
+                <tspan class="timestamp">[2026-12-16]</tspan>
+                <tspan class="cve-id"> CVE-2022-26771 </tspan>
+                <tspan class="vuln-name"> Apple Multiple Products Out-of-Bounds Write Vulnerability</tspan>
             </text>
             <text x="0" y="70" class="font-mono">
-                <tspan class="timestamp">[2026-12-11]</tspan>
-                <tspan class="cve-id"> CVE-2026-140097 </tspan>
-                <tspan class="vuln-name"> Vite Improper Encoding or Escaping of Output Vulnerability</tspan>
+                <tspan class="timestamp">[2026-12-16]</tspan>
+                <tspan class="cve-id"> CVE-2024-3157 </tspan>
+                <tspan class="vuln-name"> Google Chromium Out-of-Bounds Write Vulnerability</tspan>
             </text>
             <text x="0" y="105" class="font-mono">
-                <tspan class="timestamp">[2026-12-10]</tspan>
-                <tspan class="cve-id"> CVE-2026-136858 </tspan>
-                <tspan class="vuln-name"> JetBrains TeamCity Authorization Bypass Through User-Controlled K...</tspan>
+                <tspan class="timestamp">[2026-12-16]</tspan>
+                <tspan class="cve-id"> CVE-2026-120017 </tspan>
+                <tspan class="vuln-name"> SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of ...</tspan>
             </text>
             <text x="0" y="140" class="font-mono">
-                <tspan class="timestamp">[2026-12-10]</tspan>
-                <tspan class="cve-id"> CVE-2026-147577 </tspan>
-                <tspan class="vuln-name"> Fortinet FortiAnalyzer and FortiManager Improper Authentication V...</tspan>
+                <tspan class="timestamp">[2026-12-16]</tspan>
+                <tspan class="cve-id"> CVE-2025-29927 </tspan>
+                <tspan class="vuln-name"> Vercel Next.js Improper Authorization Vulnerability</tspan>
             </text>
             </g>
         </g>
 
-        <text x="830" y="285" class="footer-text" text-anchor="end">System Last Polled: 2026-12-16 08:12:27 UTC</text>
+        <text x="830" y="285" class="footer-text" text-anchor="end">System Last Polled: 2026-12-16 20:30:11 UTC</text>
         </svg>
