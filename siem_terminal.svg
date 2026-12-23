@@ -47,32 +47,32 @@
             <g class="scroll-group">
                 
             <text x="0" y="0" class="font-mono">
+                <tspan class="timestamp">[2026-12-23]</tspan>
+                <tspan class="cve-id"> CVE-2026-156442 </tspan>
+                <tspan class="vuln-name"> Quantum CatDV Server Improper Neutralization of Special Elements ...</tspan>
+            </text>
+            <text x="0" y="35" class="font-mono">
+                <tspan class="timestamp">[2026-12-23]</tspan>
+                <tspan class="cve-id"> CVE-2026-156441 </tspan>
+                <tspan class="vuln-name"> Quantum CatDV Server Missing Authentication for Critical Function...</tspan>
+            </text>
+            <text x="0" y="70" class="font-mono">
+                <tspan class="timestamp">[2026-12-23]</tspan>
+                <tspan class="cve-id"> CVE-2026-125615 </tspan>
+                <tspan class="vuln-name"> Six Apart Movable Type OS Command Injection Vulnerability</tspan>
+            </text>
+            <text x="0" y="105" class="font-mono">
+                <tspan class="timestamp">[2026-12-23]</tspan>
+                <tspan class="cve-id"> CVE-2026-144980 </tspan>
+                <tspan class="vuln-name"> Six Apart Movable Type Observable Discrepancy Vulnerability</tspan>
+            </text>
+            <text x="0" y="140" class="font-mono">
                 <tspan class="timestamp">[2026-12-22]</tspan>
                 <tspan class="cve-id"> CVE-2026-138442 </tspan>
                 <tspan class="vuln-name"> ServiceNow AI Platform Unsafe Reflection Vulnerability</tspan>
             </text>
-            <text x="0" y="35" class="font-mono">
-                <tspan class="timestamp">[2026-12-22]</tspan>
-                <tspan class="cve-id"> CVE-2026-145459 </tspan>
-                <tspan class="vuln-name"> Apple iOS and iPadOS SQL Injection Vulnerability</tspan>
-            </text>
-            <text x="0" y="70" class="font-mono">
-                <tspan class="timestamp">[2026-12-18]</tspan>
-                <tspan class="cve-id"> CVE-2026-152070 </tspan>
-                <tspan class="vuln-name"> Acronis Backup Improper Authorization Vulnerability</tspan>
-            </text>
-            <text x="0" y="105" class="font-mono">
-                <tspan class="timestamp">[2026-12-18]</tspan>
-                <tspan class="cve-id"> CVE-2026-152079 </tspan>
-                <tspan class="vuln-name"> Acronis Backup OS Command Injection Vulnerability</tspan>
-            </text>
-            <text x="0" y="140" class="font-mono">
-                <tspan class="timestamp">[2026-12-18]</tspan>
-                <tspan class="cve-id"> CVE-2026-146888 </tspan>
-                <tspan class="vuln-name"> Mitel MiCollab OS Command Injection Vulnerability</tspan>
-            </text>
             </g>
         </g>
 
-        <text x="830" y="285" class="footer-text" text-anchor="end">System Last Polled: 2026-12-23 12:48:36 UTC</text>
+        <text x="830" y="285" class="footer-text" text-anchor="end">System Last Polled: 2026-12-23 22:22:06 UTC</text>
         </svg>
