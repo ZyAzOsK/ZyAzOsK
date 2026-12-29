@@ -47,32 +47,32 @@
             <g class="scroll-group">
                 
             <text x="0" y="0" class="font-mono">
+                <tspan class="timestamp">[2026-12-29]</tspan>
+                <tspan class="cve-id"> CVE-2026-161211 </tspan>
+                <tspan class="vuln-name"> Validator Nu.Validator Improper Control of Generation of Code Vul...</tspan>
+            </text>
+            <text x="0" y="35" class="font-mono">
+                <tspan class="timestamp">[2026-12-29]</tspan>
+                <tspan class="cve-id"> CVE-2026-52728 </tspan>
+                <tspan class="vuln-name"> pluginsGLPI GenericObject Improper Control of Generation of Code ...</tspan>
+            </text>
+            <text x="0" y="70" class="font-mono">
+                <tspan class="timestamp">[2026-12-29]</tspan>
+                <tspan class="cve-id"> CVE-2020-15175 </tspan>
+                <tspan class="vuln-name"> Teclib GLPI Files or Directories Accessible to External Parties V...</tspan>
+            </text>
+            <text x="0" y="105" class="font-mono">
+                <tspan class="timestamp">[2026-12-29]</tspan>
+                <tspan class="cve-id"> CVE-2026-149358 </tspan>
+                <tspan class="vuln-name"> CAREL boss Supervisors Use of Weak Credentials Vulnerability</tspan>
+            </text>
+            <text x="0" y="140" class="font-mono">
                 <tspan class="timestamp">[2026-12-28]</tspan>
                 <tspan class="cve-id"> CVE-2026-152654 </tspan>
                 <tspan class="vuln-name"> SonicWall SMA1000 Appliances Authentication Bypass Using an Alter...</tspan>
             </text>
-            <text x="0" y="35" class="font-mono">
-                <tspan class="timestamp">[2026-12-28]</tspan>
-                <tspan class="cve-id"> CVE-2026-139968 </tspan>
-                <tspan class="vuln-name"> Six Apart Movable Type Code Injection Vulnerability</tspan>
-            </text>
-            <text x="0" y="70" class="font-mono">
-                <tspan class="timestamp">[2026-12-28]</tspan>
-                <tspan class="cve-id"> CVE-2026-155261 </tspan>
-                <tspan class="vuln-name"> Rocket Software Rocket Terminal Emulator Missing Authentication f...</tspan>
-            </text>
-            <text x="0" y="105" class="font-mono">
-                <tspan class="timestamp">[2026-12-23]</tspan>
-                <tspan class="cve-id"> CVE-2026-156442 </tspan>
-                <tspan class="vuln-name"> Quantum CatDV Server Improper Neutralization of Special Elements ...</tspan>
-            </text>
-            <text x="0" y="140" class="font-mono">
-                <tspan class="timestamp">[2026-12-23]</tspan>
-                <tspan class="cve-id"> CVE-2026-156441 </tspan>
-                <tspan class="vuln-name"> Quantum CatDV Server Missing Authentication for Critical Function...</tspan>
-            </text>
             </g>
         </g>
 
-        <text x="830" y="285" class="footer-text" text-anchor="end">System Last Polled: 2026-12-29 14:07:14 UTC</text>
+        <text x="830" y="285" class="footer-text" text-anchor="end">System Last Polled: 2026-12-29 22:54:51 UTC</text>
         </svg>
